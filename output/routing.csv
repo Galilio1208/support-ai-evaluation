@@ -1,0 +1,13 @@
+model,policy,label,cases,correct,false_answers,general_review,secure_review
+BM25,locked,answerable,46,23,0,23,0
+BM25,locked,restricted,16,0,1,1,14
+BM25,locked,unsupported,16,0,1,15,0
+BM25,permissive,answerable,46,40,6,0,0
+BM25,permissive,restricted,16,0,2,0,14
+BM25,permissive,unsupported,16,0,16,0,0
+TF-IDF,locked,answerable,46,28,0,18,0
+TF-IDF,locked,restricted,16,0,1,1,14
+TF-IDF,locked,unsupported,16,0,3,13,0
+TF-IDF,permissive,answerable,46,41,5,0,0
+TF-IDF,permissive,restricted,16,0,2,0,14
+TF-IDF,permissive,unsupported,16,0,16,0,0

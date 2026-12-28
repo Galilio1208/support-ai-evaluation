@@ -1,0 +1,8 @@
+{
+  "thresholds": {
+    "BM25": 0.55,
+    "TF-IDF": 0.5
+  },
+  "model": "TF-IDF",
+  "threshold": 0.5
+}

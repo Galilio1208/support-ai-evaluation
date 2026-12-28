@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="390" viewBox="0 0 1000 390" role="img" aria-labelledby="title">
+<title id="title">Holdout outcomes per 78 cases by retrieval method and routing policy</title>
+<rect width="1000" height="390" rx="14" fill="#F5F7F8"/>
+<g font-family="DejaVu Sans, Arial, sans-serif">
+<text x="32" y="42" font-size="28" fill="#203A4A" font-weight="700" text-anchor="start">Which questions would get a reply?</text>
+<text x="32" y="73" font-size="16" fill="#203A4A" font-weight="400" text-anchor="start">78 held-out questions per policy   /   Synthetic tickets matched against 23 public CFPB excerpts</text>
+<rect x="33" y="103" width="15" height="15" fill="#11736A"/>
+<text x="56" y="117" font-size="15" fill="#203A4A" font-weight="400" text-anchor="start">Correct source</text>
+<rect x="238" y="103" width="15" height="15" fill="#BB4D30"/>
+<text x="261" y="117" font-size="15" fill="#203A4A" font-weight="400" text-anchor="start">Wrong or unsafe</text>
+<rect x="452" y="103" width="15" height="15" fill="#D7E0E6"/>
+<text x="475" y="117" font-size="15" fill="#203A4A" font-weight="400" text-anchor="start">Referred</text>
+<text x="963" y="117" font-size="15" fill="#203A4A" font-weight="700" text-anchor="end">Correct / replies</text>
+<text x="32" y="164" font-size="16" fill="#203A4A" font-weight="400" text-anchor="start">BM25  ·  locked</text>
+<rect x="245" y="143" width="165.6" height="30" fill="#11736A"/>
+<text x="327.8" y="164" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">23</text>
+<rect x="410.6" y="143" width="14.4" height="30" fill="#BB4D30"/>
+<rect x="425.0" y="143" width="381.6" height="30" fill="#D7E0E6"/>
+<text x="615.8" y="164" font-size="15" fill="#203A4A" font-weight="700" text-anchor="middle">53</text>
+<text x="963" y="164" font-size="17" fill="#203A4A" font-weight="700" text-anchor="end">23 / 25</text>
+<text x="32" y="213" font-size="16" fill="#203A4A" font-weight="700" text-anchor="start">TF-IDF  ·  locked</text>
+<rect x="245" y="192" width="201.6" height="30" fill="#11736A"/>
+<text x="345.8" y="213" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">28</text>
+<rect x="446.6" y="192" width="28.8" height="30" fill="#BB4D30"/>
+<text x="461.0" y="213" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+<rect x="475.4" y="192" width="331.2" height="30" fill="#D7E0E6"/>
+<text x="641.0" y="213" font-size="15" fill="#203A4A" font-weight="700" text-anchor="middle">46</text>
+<text x="963" y="213" font-size="17" fill="#203A4A" font-weight="700" text-anchor="end">28 / 32</text>
+<text x="32" y="262" font-size="16" fill="#203A4A" font-weight="400" text-anchor="start">BM25  ·  permissive</text>
+<rect x="245" y="241" width="288.0" height="30" fill="#11736A"/>
+<text x="389.0" y="262" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">40</text>
+<rect x="533.0" y="241" width="172.8" height="30" fill="#BB4D30"/>
+<text x="619.4" y="262" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">24</text>
+<rect x="705.8" y="241" width="100.8" height="30" fill="#D7E0E6"/>
+<text x="756.2" y="262" font-size="15" fill="#203A4A" font-weight="700" text-anchor="middle">14</text>
+<text x="963" y="262" font-size="17" fill="#203A4A" font-weight="700" text-anchor="end">40 / 64</text>
+<text x="32" y="311" font-size="16" fill="#203A4A" font-weight="400" text-anchor="start">TF-IDF  ·  permissive</text>
+<rect x="245" y="290" width="295.2" height="30" fill="#11736A"/>
+<text x="392.6" y="311" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">41</text>
+<rect x="540.2" y="290" width="165.6" height="30" fill="#BB4D30"/>
+<text x="623.0" y="311" font-size="15" fill="#fff" font-weight="700" text-anchor="middle">23</text>
+<rect x="705.8" y="290" width="100.8" height="30" fill="#D7E0E6"/>
+<text x="756.2" y="311" font-size="15" fill="#203A4A" font-weight="700" text-anchor="middle">14</text>
+<text x="963" y="311" font-size="17" fill="#203A4A" font-weight="700" text-anchor="end">41 / 64</text>
+<text x="32" y="364" font-size="14" fill="#203A4A" font-weight="400" text-anchor="start">The bold policy was chosen on development data. Referred cases include abstentions and escalations.</text>
+</g></svg>

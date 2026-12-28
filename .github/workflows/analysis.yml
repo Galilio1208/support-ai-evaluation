@@ -1,0 +1,24 @@
+name: Reproduce support evaluation
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  reproduce:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Rebuild frozen experiment offline
+        run: |
+          python evaluate.py
+          python dashboard.py
+          git diff --exit-code -- output dashboard.html
+      - name: Install optional replay dependencies
+        run: python -m pip install -r requirements-api.txt
+      - name: Run contracts and regression checks
+        run: python -m unittest -v

@@ -1,0 +1,19 @@
+{
+  "policy": {
+    "thresholds": {
+      "BM25": 0.55,
+      "TF-IDF": 0.5
+    },
+    "model": "TF-IDF",
+    "threshold": 0.5
+  },
+  "files": {
+    "data/dev.csv": "5b8c3aa525070921aacd43911d6365e290335d0f6564fae8efb6396666527dd2",
+    "data/holdout.csv": "c758f4c8e0c86f6e8555bf2c653b5c56ea216df8ae0cff868026dd53b5bdef6c",
+    "data/sources.csv": "c330af1067259f8024fe520722971acfe2bf5c333f6717baf13e3945267f5c95",
+    "retrieval.py": "efd4135eed6dbd5065afb80e13d619ee0d7e93ddc0fb880fe860b848eb1c5ef9",
+    "quality.sql": "a6b271c1f15b3590b056005ef906b5de5de0bb1f8d2d90e475c6fac4952316f6",
+    "protocol.json": "48fe16f59a22528fd862b146e9961f926107c6056c1203a91446c65bbfd4600b",
+    "evaluate.py": "3c404839e682dbc803ec377c259b081a59edbc706b3403a13e1a4604f77acf45"
+  }
+}

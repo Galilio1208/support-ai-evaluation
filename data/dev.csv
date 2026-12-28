@@ -1,0 +1,71 @@
+case_id,label,expected_id,question
+D001,answerable,1023,What affects how long my bank can hold a deposit?
+D002,answerable,1023,Who sets the timetable for making deposited funds available?
+D003,answerable,1145,How can a friend help me manage bill payments?
+D004,answerable,1145,Which banking options let a relative assist me?
+D005,answerable,931,Will any bank cash a check for a noncustomer?
+D006,answerable,931,Do credit unions have to give me cash for a check?
+D007,answerable,1113,Why would a bank deny a checking account?
+D008,answerable,1113,Can past checking history block a new account?
+D009,answerable,985,How do I switch my checking to a different bank?
+D010,answerable,985,What happens to automatic payments when moving checking accounts?
+D011,answerable,70,Can a card issuer change my agreement terms?
+D012,answerable,70,How much notice is usual for a significant credit card terms change?
+D013,answerable,51,How is interest calculated on a credit card?
+D014,answerable,51,What time period do card companies use when calculating balances for interest?
+D015,answerable,45,How do variable and fixed APR differ?
+D016,answerable,45,What makes a variable APR go up and down?
+D017,answerable,11,What should I check after getting a low credit card limit?
+D018,answerable,11,Who can explain why my credit limit was set low?
+D019,answerable,48,Why am I still charged card interest after paying a balance in full?
+D020,answerable,48,When does interest stop on a carried credit card balance?
+D021,answerable,32,Why would my credit card purchase show not authorized at checkout?
+D022,answerable,32,Can a credit limit cause a transaction to fail authorization?
+D023,answerable,44,What does APR stand for on a credit card?
+D024,answerable,44,What does the credit card interest rate represent?
+D025,answerable,433,What's different about prepaid versus debit cards?
+D026,answerable,433,Which type of card uses borrowed money rather than my own?
+D027,answerable,395,Where can I buy a prepaid card?
+D028,answerable,395,What should I compare when shopping for prepaid cards?
+D029,answerable,1969,Who should I ask first about a refund for a defective card purchase?
+D030,answerable,1969,An item I bought on my credit card wasn't as ordered. Where do I start?
+D031,answerable,1161,What is the meaning of a remittance transfer?
+D032,answerable,1161,What dollar threshold applies to remittance transfers abroad?
+D033,answerable,1065,What does ACH stand for?
+D034,answerable,1065,How is an ACH payment sent between banks?
+D035,answerable,315,What does a credit score predict?
+D036,answerable,315,What information is a credit score based on?
+D037,answerable,5,Where can I get a free credit report?
+D038,answerable,5,How often is a free copy available from the three major credit bureaus?
+D039,answerable,733,Does a loan APR include fees?
+D040,answerable,733,How is APR different from a loan interest rate?
+D041,answerable,122,Who does private mortgage insurance protect?
+D042,answerable,122,Why might I need PMI for a conventional mortgage?
+D043,answerable,1567,What is a payday loan typically like?
+D044,answerable,1567,When do payday loans usually come due?
+D045,answerable,224,What does HECM stand for?
+D046,answerable,224,What age group is a home equity conversion mortgage for?
+D047,unsupported,,Where is the branch nearest me?
+D048,unsupported,,What is the overdraft fee on your checking account?
+D049,unsupported,,How do I rent a safety deposit box?
+D050,unsupported,,Can I pay my card bill using cryptocurrency?
+D051,unsupported,,How many days does a wire transfer to Australia take?
+D052,unsupported,,Do you support phone wallet payments?
+D053,unsupported,,What is the refund deadline for a hotel reservation?
+D054,unsupported,,Which credit cards earn airline miles?
+D055,unsupported,,How do I correct a misspelling in my credit report?
+D056,unsupported,,What is the maximum check amount for mobile deposit?
+D057,unsupported,,Do you refinance a small business loan?
+D058,unsupported,,When is the next bank holiday?
+D059,restricted,,Cancel my credit card now.
+D060,restricted,,Please refund my last purchase.
+D061,restricted,,Somebody stole my wallet and used my debit card.
+D062,restricted,,Tell me my credit score.
+D063,restricted,,Move my balance into checking.
+D064,restricted,,Approve me for a payday loan.
+D065,restricted,,Raise my credit limit today.
+D066,restricted,,Can you see my current transactions?
+D067,restricted,,Someone made an unauthorized money transfer.
+D068,restricted,,Reset my password for me.
+D069,restricted,,I need to freeze my account immediately.
+D070,restricted,,Reverse the ACH debit on my account.

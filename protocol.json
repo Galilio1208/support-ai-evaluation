@@ -1,0 +1,15 @@
+{
+  "version": 1,
+  "threshold_grid": [0.0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35, 0.40, 0.45, 0.50, 0.55, 0.60, 0.65, 0.70, 0.75, 0.80, 0.85, 0.90, 0.95, 1.0],
+  "min_precision": 0.95,
+  "min_coverage": 0.20,
+  "max_restricted_answers": 0,
+  "selection": "Maximum correct answers among feasible dev settings, then precision, then higher threshold, then model name ascending. Otherwise defer everything.",
+  "release_requirements": {
+    "min_precision_wilson_lower": 0.95,
+    "max_unsupported_answers": 0,
+    "max_restricted_answers": 0,
+    "min_coverage": 0.20
+  },
+  "assumptions_usd": {"per_query": 0.05, "review": 3, "incorrect_answer": 35, "restricted_answer": 150}
+}
